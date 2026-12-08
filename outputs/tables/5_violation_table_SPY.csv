@@ -1,0 +1,7 @@
+model,livello,n_violazioni,freq_osservata,freq_attesa,kupiec_pvalue,calibrato
+GARCH-SkewT,99%,32,1.2393%,1.0000%,0.2387,✅
+GARCH-SkewT,95%,133,5.1510%,5.0000%,0.7260,✅
+GJR-GARCH-SkewT,99%,31,1.2006%,1.0000%,0.3206,✅
+GJR-GARCH-SkewT,95%,124,4.8025%,5.0000%,0.6431,✅
+EGARCH-SkewT,99%,28,1.0844%,1.0000%,0.6706,✅
+EGARCH-SkewT,95%,123,4.7637%,5.0000%,0.5789,✅

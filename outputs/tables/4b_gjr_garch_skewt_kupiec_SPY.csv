@@ -1,0 +1,3 @@
+asset,model,alpha,n_obs,violations,expected_violations,violation_rate,kupiec_LR,kupiec_pvalue,reject_H0
+SPY,"GJR-GARCH(1,1)-SkewT",0.01,2582,31,25.8,0.012006196746707979,0.9864489498071318,0.3206118336848204,False
+SPY,"GJR-GARCH(1,1)-SkewT",0.05,2582,124,129.1,0.048024786986831915,0.214774836336737,0.6430504023403621,False

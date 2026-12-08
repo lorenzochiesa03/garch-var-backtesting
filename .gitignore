@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+prices.csv
+returns.csv
+outputs/tables/*_var_forecasts_*.csv
+outputs/tables/3a_volatility_garch_*.csv
+outputs/tables/3b_var_garch_series_*.csv

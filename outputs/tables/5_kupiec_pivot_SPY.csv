@@ -1,0 +1,4 @@
+model,viol_rate_99,expected_99,kupiec_p_99,reject_99,viol_rate_95,expected_95,kupiec_p_95,reject_95
+GARCH-SkewT,1.2393%,1.0000%,0.2387,False,5.1510%,5.0000%,0.7260,False
+GJR-GARCH-SkewT,1.2006%,1.0000%,0.3206,False,4.8025%,5.0000%,0.6431,False
+EGARCH-SkewT,1.0844%,1.0000%,0.6706,False,4.7637%,5.0000%,0.5789,False

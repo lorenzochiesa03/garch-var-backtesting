@@ -1,0 +1,7 @@
+modello,livello,n_osservazioni,n_violazioni,freq_violazioni,freq_attesa,coverage_ok
+Storico,95%,4082,205,5.0220%,5.0000%,True
+Normale,95%,4082,184,4.5076%,5.0000%,True
+GARCH,95%,4082,213,5.2180%,5.0000%,True
+Storico,99%,4082,41,1.0044%,1.0000%,True
+Normale,99%,4082,83,2.0333%,1.0000%,False
+GARCH,99%,4082,45,1.1024%,1.0000%,True
